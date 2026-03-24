@@ -33,8 +33,7 @@ class CartAdapter(
         val item = list[position]
 
         holder.txtCartName.text = item.nombre
-        holder.txtCartPrice.text = "$ ${item.precio}"
-
+        holder.txtCartPrice.text = "$ ${item.precio.toInt()}"
         Glide.with(holder.itemView.context)
             .load(item.urlImagen)
             .into(holder.imgCartProduct)

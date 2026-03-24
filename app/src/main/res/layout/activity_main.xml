@@ -11,7 +11,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="16dp"
-        android:text="Shoes Tap"
+        android:text="Bienvenido"
         android:textColor="#222222"
         android:textSize="24sp"
         android:textStyle="bold"

@@ -18,4 +18,19 @@ object CartManager {
     fun getItems(): MutableList<Item> {
         return cartItems
     }
+
+    // ✅ TOTAL SIN ENVÍO
+    fun getTotal(): Double {
+        var total = 0.0
+        for (item in cartItems) {
+            total += item.precio
+        }
+        return total
+    }
+
+    // ✅ TOTAL CON ENVÍO
+    fun getTotalConEnvio(): Double {
+        val envio = 3000.0
+        return getTotal() + envio
+    }
 }

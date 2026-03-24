@@ -31,7 +31,7 @@ class ProductAdapter(
         val item = list[position]
 
         holder.productName.text = item.nombre
-        holder.productPrice.text = "$ ${item.precio}"
+        holder.productPrice.text = "$ ${item.precio.toInt()}"
 
         Glide.with(holder.itemView.context)
             .load(item.urlImagen)

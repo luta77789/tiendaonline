@@ -46,7 +46,7 @@ class ProductDetailFragment : Fragment() {
         )
 
         detailName.text = item.nombre
-        detailPrice.text = "$ ${item.precio}"
+        detailPrice.text = "$ ${item.precio.toInt()}"
 
         Glide.with(requireContext())
             .load(item.urlImagen)
